@@ -51,7 +51,7 @@
         <form action="{{ route('catalog') }}" method="GET" class="search-form">
             <div class="search-bar kid-search-bar">
                 <i class="fa-solid fa-magnifying-glass search-icon"></i>
-                <input type="text" name="q" placeholder="Ketik nama jajanan (misal: Ultra Milk, Milo, Oreo, Teh Botol)..." required autocomplete="off">
+                <input type="text" name="q" placeholder="Ketik nama jajanan (misal: Susu Cokelat, Biskuit, Teh Melati, Jus)..." required autocomplete="off">
                 <button type="submit" class="btn-search kid-btn-search">
                     Cari! 🚀
                 </button>
@@ -61,10 +61,10 @@
         <!-- Shortcut Pencarian Cepat Jajanan Favorit -->
         <div class="quick-keywords kid-keywords">
             <span class="quick-label">Jajanan Populer:</span>
-            <a href="{{ route('catalog', ['q' => 'Ultra Milk']) }}">🥛 Ultra Milk</a>
-            <a href="{{ route('catalog', ['q' => 'Milo']) }}">⚡ Milo</a>
-            <a href="{{ route('catalog', ['q' => 'Oreo']) }}">🍪 Oreo</a>
-            <a href="{{ route('catalog', ['q' => 'Teh']) }}">🍵 Teh Pucuk</a>
+            <a href="{{ route('catalog', ['q' => 'Susu UHT']) }}">🥛 Susu Cokelat</a>
+            <a href="{{ route('catalog', ['q' => 'Malt']) }}">⚡ Malt Cokelat</a>
+            <a href="{{ route('catalog', ['q' => 'Biskuit']) }}">🍪 Biskuit</a>
+            <a href="{{ route('catalog', ['q' => 'Teh']) }}">🍵 Teh Melati</a>
             <a href="{{ route('catalog', ['level' => 'rendah']) }}">💧 Air 0g Gula</a>
         </div>
 

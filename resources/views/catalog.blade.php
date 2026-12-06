@@ -20,7 +20,7 @@
         <form action="{{ route('catalog') }}" method="GET" class="filter-form">
             <div class="toolbar-search kid-search-box">
                 <i class="fa-solid fa-magnifying-glass"></i>
-                <input type="text" name="q" value="{{ $keyword }}" placeholder="Cari jajanan kesukaanmu (contoh: Milo, Oreo, Ultra Milk, Teh Pucuk)...">
+                <input type="text" name="q" value="{{ $keyword }}" placeholder="Cari jajanan kesukaanmu (contoh: Susu Cokelat, Biskuit, Teh Melati, Soda)...">
                 @if($keyword)
                     <a href="{{ route('catalog', ['category' => $selectedCategory, 'level' => $selectedLevel]) }}" class="clear-search" title="Hapus pencarian">
                         <i class="fa-solid fa-xmark"></i>

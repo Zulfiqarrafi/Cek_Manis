@@ -14,7 +14,7 @@ class RecommendationController extends Controller
             $defaultHistories = [
                 [
                     'id' => 'demo_1',
-                    'name' => 'Teh Botol Sosro Kotak (250 ml)',
+                    'name' => 'Teh Melati Kotak (250 ml)',
                     'sugar' => 22,
                     'time' => '09:30',
                     'source' => 'Katalog',
@@ -22,7 +22,7 @@ class RecommendationController extends Controller
                 ],
                 [
                     'id' => 'demo_2',
-                    'name' => 'Biskuit Oreo Original (3 Keping)',
+                    'name' => 'Biskuit Sandwich Cokelat Krim Vanila (3 Keping)',
                     'sugar' => 11,
                     'time' => '13:15',
                     'source' => 'Katalog',
@@ -77,7 +77,7 @@ class RecommendationController extends Controller
             [
                 'bad_name' => 'Boba Brown Sugar Milk',
                 'bad_sugar' => 38,
-                'good_name' => 'Air Kelapa Murni / Hydro Coco',
+                'good_name' => 'Air Kelapa Murni Kemasan / Segar',
                 'good_sugar' => 11,
                 'saved_sugar' => 27,
                 'icon' => 'fa-glass-water',

@@ -14,7 +14,7 @@ class HistoryController extends Controller
             $defaultHistories = [
                 [
                     'id' => 'demo_1',
-                    'name' => 'Teh Botol Sosro Kotak (250 ml)',
+                    'name' => 'Teh Melati Kotak (250 ml)',
                     'sugar' => 22,
                     'time' => '09:30',
                     'source' => 'Katalog',
@@ -22,7 +22,7 @@ class HistoryController extends Controller
                 ],
                 [
                     'id' => 'demo_2',
-                    'name' => 'Biskuit Oreo Original (3 Keping)',
+                    'name' => 'Biskuit Sandwich Cokelat Krim Vanila (3 Keping)',
                     'sugar' => 11,
                     'time' => '13:15',
                     'source' => 'Katalog',
@@ -118,7 +118,7 @@ class HistoryController extends Controller
         $demo = [
             [
                 'id' => 'demo_1',
-                'name' => 'Teh Botol Sosro Kotak (250 ml)',
+                'name' => 'Teh Melati Kotak (250 ml)',
                 'sugar' => 22,
                 'time' => '09:30',
                 'source' => 'Katalog',
@@ -126,7 +126,7 @@ class HistoryController extends Controller
             ],
             [
                 'id' => 'demo_2',
-                'name' => 'Biskuit Oreo Original (3 Keping)',
+                'name' => 'Biskuit Sandwich Cokelat Krim Vanila (3 Keping)',
                 'sugar' => 11,
                 'time' => '13:15',
                 'source' => 'Katalog',
