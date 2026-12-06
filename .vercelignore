@@ -1,0 +1,17 @@
+/vendor
+/node_modules
+/.env
+/.env.*
+/.agents
+/.claude
+/.vscode
+/cloudflared.exe
+/*.bat
+/docker
+/Dockerfile
+/render.yaml
+/tests
+/storage/logs/*.log
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/framework/cache/data/*
