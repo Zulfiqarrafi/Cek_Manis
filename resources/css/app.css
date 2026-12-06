@@ -1345,3 +1345,24 @@ body.kid-theme {
     color: var(--text-muted);
     font-weight: 700;
 }
+
+@media (max-width: 768px) {
+    .eval-quota-grid,
+    .kid-mission-grid,
+    .kid-healthy-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .kid-swap-card {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .swap-arrow {
+        transform: rotate(90deg);
+    }
+
+    .save-benefit {
+        max-width: 100%;
+    }
+}

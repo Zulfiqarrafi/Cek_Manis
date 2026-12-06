@@ -73,11 +73,11 @@ class CalculatorController extends Controller
         $level = 'RENDAH';
         if ($totalSugarGrams > 15) {
             $level = 'TINGGI';
-        } elseif ($totalSugarGrams >= 6) {
+        } elseif ($totalSugarGrams > 5) {
             $level = 'SEDANG';
         }
 
-        $portionLabel = $portions > 1 ? " ({$portions} porsi)" : '';
+        $portionLabel = $portions != 1.0 ? " ({$portions} porsi)" : '';
 
         $histories = Session::get('histories', []);
         array_unshift($histories, [

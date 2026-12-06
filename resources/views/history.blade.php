@@ -65,8 +65,8 @@
 
     <!-- Total Gula Harian Card Gamified -->
     @php
-        $isDanger = $percentage > 100;
-        $isWarning = $percentage >= 50 && $percentage <= 100;
+        $isDanger = $total > 50;
+        $isWarning = $total >= 25 && $total <= 50;
         $cardBg = $isDanger ? '#FEF2F2' : ($isWarning ? '#FFFBEB' : '#ECFDF5');
         $cardBorder = $isDanger ? '#FECACA' : ($isWarning ? '#FDE68A' : '#A7F3D0');
         $mainColor = $isDanger ? '#EF4444' : ($isWarning ? '#D97706' : '#059669');
@@ -109,7 +109,7 @@
         <div class="kid-message-box warning">
             <span style="font-size: 24px;">⚠️</span>
             <div>
-                <strong>Hati-hati Sobat!</strong> Gulamu sudah mencapai {{ $percentage }}% dari batas harian. Sisa jatah amanmu tinggal {{ max(0, 50 - $total) }}g lagi.
+                <strong>Hati-hati Sobat!</strong> Gulamu sudah mencapai {{ $percentage }}% dari batas harian. Sisa jatah amanmu tinggal {{ round(max(0, 50 - $total), 1) }}g lagi.
             </div>
         </div>
         @else
@@ -160,7 +160,7 @@
         @forelse($histories as $index => $h)
         @php
             $itemSugar = (float) ($h['sugar'] ?? 0);
-            $itemLevel = $h['level'] ?? ($itemSugar > 15 ? 'TINGGI' : ($itemSugar >= 6 ? 'SEDANG' : 'RENDAH'));
+            $itemLevel = $h['level'] ?? ($itemSugar > 15 ? 'TINGGI' : ($itemSugar > 5 ? 'SEDANG' : 'RENDAH'));
             $itemBg = $itemLevel === 'TINGGI' ? '#FEF2F2' : ($itemLevel === 'SEDANG' ? '#FFFBEB' : '#ECFDF5');
             $itemColor = $itemLevel === 'TINGGI' ? '#DC2626' : ($itemLevel === 'SEDANG' ? '#D97706' : '#059669');
             $itemEmoji = $itemLevel === 'TINGGI' ? '🚨' : ($itemLevel === 'SEDANG' ? '👍' : '🌟');

@@ -568,7 +568,7 @@ class ProductService
             'sugar_level' => 'RENDAH',
             'energy' => '5 kkal',
             'carbs' => '1 g',
-            'icon' => 'fa-mint',
+            'icon' => 'fa-leaf',
             'description' => 'Air putih dengan rendaman irisan lemon dan daun mint segar bebas gula tambahan.',
         ],
 

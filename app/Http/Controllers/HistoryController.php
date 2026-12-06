@@ -71,7 +71,7 @@ class HistoryController extends Controller
         $level = 'RENDAH';
         if ($sugar > 15) {
             $level = 'TINGGI';
-        } elseif ($sugar >= 6) {
+        } elseif ($sugar > 5) {
             $level = 'SEDANG';
         }
 

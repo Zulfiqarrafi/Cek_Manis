@@ -234,15 +234,20 @@
         const portions = parseFloat(document.getElementById('portions').value) || 1;
         const unit = getSelectedUnit();
 
-        // Label badge update
+        // Label badge & slider max update
         const unitLabelBadge = document.getElementById('unit-label-badge');
+        const slider = document.getElementById('sugar-slider');
         if (unit === 'teaspoon') {
             unitLabelBadge.textContent = 'sendok teh (sdt)';
+            slider.max = 15;
         } else if (unit === 'tablespoon') {
             unitLabelBadge.textContent = 'sendok makan (sdm)';
+            slider.max = 6;
         } else {
             unitLabelBadge.textContent = 'gram (g)';
+            slider.max = 60;
         }
+        slider.value = Math.min(amount, parseFloat(slider.max));
 
         // Calculate sugar in grams
         let gramsPerPortion = amount;
